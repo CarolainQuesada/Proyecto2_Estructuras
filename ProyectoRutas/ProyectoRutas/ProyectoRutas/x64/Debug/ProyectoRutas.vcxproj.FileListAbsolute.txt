@@ -1,0 +1,3 @@
+C:\programacion\ProyectoRutas\ProyectoRutas\x64\Debug\ProyectoRutas.vcxproj.AssemblyReference.cache
+C:\Users\sgtom\Desktop\ProyectoRutas\ProyectoRutas\x64\Debug\ProyectoRutas.vcxproj.AssemblyReference.cache
+C:\Users\sgtom\Desktop\proyectos\ProyectoRutas\ProyectoRutas\x64\Debug\ProyectoRutas.vcxproj.AssemblyReference.cache

@@ -1,0 +1,72 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly ProyectoRutas, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class ProyectoRutas.Usuario: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(Int32, System.String, Int32, Double): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Double Saldo 'get set' : 
+    Int32 Edad 'get set' : 
+    System.String Nombre 'get set' : 
+    Int32 Id   'get set' : 
+  Methods:
+    get_Id(): PrivateScope, Public, HideBySig, SpecialName
+    set_Id(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_Nombre(): PrivateScope, Public, HideBySig, SpecialName
+    set_Nombre(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Edad(): PrivateScope, Public, HideBySig, SpecialName
+    set_Edad(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_Saldo(): PrivateScope, Public, HideBySig, SpecialName
+    set_Saldo(Double): PrivateScope, Public, HideBySig, SpecialName
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    ToFileString(): PrivateScope, Public, HideBySig
+Class ProyectoRutas.NodoUsuario: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(ProyectoRutas.Usuario): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    ProyectoRutas.Usuario usuario : Public
+    ProyectoRutas.NodoUsuario izquierdo : Public
+    ProyectoRutas.NodoUsuario derecho : Public
+Class ProyectoRutas.ArbolUsuarios: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    Insertar(Usuario): PrivateScope, Public, HideBySig
+    Buscar(Int32): PrivateScope, Public, HideBySig
+    Eliminar(Int32): PrivateScope, Public, HideBySig
+    Actualizar(Usuario): PrivateScope, Public, HideBySig
+    ObtenerInOrden(): PrivateScope, Public, HideBySig
+    ObtenerPreOrden(): PrivateScope, Public, HideBySig
+    ObtenerPostOrden(): PrivateScope, Public, HideBySig
+    ObtenerUsuariosOrdenadosPorNombre(): PrivateScope, Public, HideBySig
+    CargarDesdeArchivo(String): PrivateScope, Public, HideBySig
+    GuardarEnArchivo(String): PrivateScope, Public, HideBySig
+    ContarUsuarios(): PrivateScope, Public, HideBySig
+    ExisteUsuario(Int32): PrivateScope, Public, HideBySig
+    ObtenerRaiz(): PrivateScope, Public, HideBySig
+    ObtenerIzquierdo(NodoUsuario): PrivateScope, Public, HideBySig
+    ObtenerDerecho(NodoUsuario): PrivateScope, Public, HideBySig
+    ObtenerUsuario(NodoUsuario): PrivateScope, Public, HideBySig
+    ObtenerAltura(): PrivateScope, Public, HideBySig
+    ObtenerCantidadNodos(): PrivateScope, Public, HideBySig
+Class ProyectoRutas.FormReportes: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class ProyectoRutas.FormularioUsuarios: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class ProyectoRutas.FormularioRedTransporte: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class ProyectoRutas.MainForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
